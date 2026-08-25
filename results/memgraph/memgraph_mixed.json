@@ -1,0 +1,17 @@
+{
+    "database": "memgraph",
+    "workload": "mixed",
+    "total_operations": 500,
+    "reads": 400,
+    "writes": 100,
+    "workers": 5,
+    "run_id": "9156b6be-9ae7-47b0-80a5-6d95ecd770b0",
+    "elapsed_seconds": 604.0094173001125,
+    "throughput_ops_per_sec": 0.8278016628200456,
+    "total_p50_ms": 3686.466049985029,
+    "total_p95_ms": 13547.60917002568,
+    "read_p50_ms": 3891.743200016208,
+    "read_p95_ms": 14560.449264955241,
+    "write_p50_ms": 2459.7230500075966,
+    "write_p95_ms": 11718.71791499434
+}

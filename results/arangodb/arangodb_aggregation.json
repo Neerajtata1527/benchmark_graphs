@@ -1,0 +1,11 @@
+{
+    "database": "arangodb",
+    "workload": "aggregation",
+    "iterations": 100,
+    "warmup_iterations": 20,
+    "p50_ms": 45.9849500330165,
+    "p95_ms": 49.91468506632373,
+    "mean_ms": 46.20363799389452,
+    "min_ms": 43.38430007919669,
+    "max_ms": 52.037900080904365
+}

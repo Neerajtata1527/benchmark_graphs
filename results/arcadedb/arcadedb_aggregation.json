@@ -1,0 +1,11 @@
+{
+    "database": "arcadedb",
+    "workload": "aggregation",
+    "iterations": 100,
+    "warmup_iterations": 20,
+    "p50_ms": 1.1784499511122704,
+    "p95_ms": 1.4948649681173265,
+    "mean_ms": 1.2285389984026551,
+    "min_ms": 0.924200052395463,
+    "max_ms": 2.0566999446600676
+}

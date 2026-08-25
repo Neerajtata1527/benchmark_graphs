@@ -1,0 +1,12 @@
+{
+    "database": "arangodb",
+    "workload": "ingestion",
+    "nodes_loaded": 7115,
+    "relationships_loaded": 103689,
+    "ingestion_time_seconds": 12.3772,
+    "nodes_per_second": 574.85,
+    "relationships_per_second": 8377.45,
+    "verified_nodes": 7115,
+    "verified_relationships": 103689,
+    "verification_passed": true
+}

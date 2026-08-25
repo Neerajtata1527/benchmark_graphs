@@ -1,0 +1,23 @@
+{
+    "database": "arcadedb",
+    "workload": "mixed",
+    "total_operations": 500,
+    "read_operations": 400,
+    "write_operations": 100,
+    "workers": 5,
+    "run_id": "58d43ea4-127a-4a68-a587-dd8dc281d81b",
+    "elapsed_seconds": 3.615573599934578,
+    "throughput_ops_per_sec": 138.29064356732974,
+    "total": {
+        "p50_ms": 3.7473998963832855,
+        "p95_ms": 155.08025009185076
+    },
+    "read": {
+        "p50_ms": 3.3785999985411763,
+        "p95_ms": 6.395200174301863
+    },
+    "write": {
+        "p50_ms": 95.85790010169148,
+        "p95_ms": 661.0900850151666
+    }
+}

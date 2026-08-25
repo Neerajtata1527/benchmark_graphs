@@ -1,0 +1,9 @@
+{
+    "database": "cognodb",
+    "workload": "ingestion",
+    "nodes_loaded": 7115,
+    "relationships_loaded": 103689,
+    "ingestion_time_seconds": 159.7721,
+    "nodes_per_second": 44.53,
+    "relationships_per_second": 648.98
+}

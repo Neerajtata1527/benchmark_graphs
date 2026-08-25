@@ -1,0 +1,512 @@
+{
+    "database": "neo4j",
+    "workload": "aggregation",
+    "iterations": 100,
+    "p50_ms": 199.20074997935444,
+    "p95_ms": 206.55842998530716,
+    "mean_ms": 169.06240999000147,
+    "min_ms": 86.97890001349151,
+    "max_ms": 1023.4419000335038,
+    "measurements": [
+        {
+            "start_node": 5931,
+            "latency_ms": 114.73979987204075,
+            "vote_count": 0
+        },
+        {
+            "start_node": 991,
+            "latency_ms": 204.67270002700388,
+            "vote_count": 0
+        },
+        {
+            "start_node": 215,
+            "latency_ms": 102.10640006698668,
+            "vote_count": 100
+        },
+        {
+            "start_node": 6967,
+            "latency_ms": 102.3918001446873,
+            "vote_count": 0
+        },
+        {
+            "start_node": 2453,
+            "latency_ms": 205.35270008258522,
+            "vote_count": 1
+        },
+        {
+            "start_node": 2184,
+            "latency_ms": 114.90989988669753,
+            "vote_count": 3
+        },
+        {
+            "start_node": 1984,
+            "latency_ms": 191.70010020025074,
+            "vote_count": 7
+        },
+        {
+            "start_node": 1244,
+            "latency_ms": 204.9418999813497,
+            "vote_count": 2
+        },
+        {
+            "start_node": 6914,
+            "latency_ms": 99.66920013539493,
+            "vote_count": 95
+        },
+        {
+            "start_node": 914,
+            "latency_ms": 105.03819980658591,
+            "vote_count": 7
+        },
+        {
+            "start_node": 6301,
+            "latency_ms": 204.82160011306405,
+            "vote_count": 1
+        },
+        {
+            "start_node": 6958,
+            "latency_ms": 101.6061999835074,
+            "vote_count": 2
+        },
+        {
+            "start_node": 4999,
+            "latency_ms": 205.90920001268387,
+            "vote_count": 0
+        },
+        {
+            "start_node": 776,
+            "latency_ms": 204.89389984868467,
+            "vote_count": 1
+        },
+        {
+            "start_node": 5454,
+            "latency_ms": 101.85669991187751,
+            "vote_count": 19
+        },
+        {
+            "start_node": 3803,
+            "latency_ms": 204.81760008260608,
+            "vote_count": 10
+        },
+        {
+            "start_node": 275,
+            "latency_ms": 204.7162998933345,
+            "vote_count": 56
+        },
+        {
+            "start_node": 257,
+            "latency_ms": 109.87010016106069,
+            "vote_count": 8
+        },
+        {
+            "start_node": 837,
+            "latency_ms": 119.87769999541342,
+            "vote_count": 4
+        },
+        {
+            "start_node": 1943,
+            "latency_ms": 86.97890001349151,
+            "vote_count": 3
+        },
+        {
+            "start_node": 2069,
+            "latency_ms": 202.5214999448508,
+            "vote_count": 17
+        },
+        {
+            "start_node": 4618,
+            "latency_ms": 104.17650011368096,
+            "vote_count": 4
+        },
+        {
+            "start_node": 5559,
+            "latency_ms": 195.88000001385808,
+            "vote_count": 0
+        },
+        {
+            "start_node": 230,
+            "latency_ms": 206.01470000110567,
+            "vote_count": 6
+        },
+        {
+            "start_node": 5158,
+            "latency_ms": 101.35409981012344,
+            "vote_count": 1
+        },
+        {
+            "start_node": 1761,
+            "latency_ms": 204.6034000813961,
+            "vote_count": 2
+        },
+        {
+            "start_node": 6703,
+            "latency_ms": 167.2831999603659,
+            "vote_count": 1
+        },
+        {
+            "start_node": 6030,
+            "latency_ms": 139.90670000202954,
+            "vote_count": 1
+        },
+        {
+            "start_node": 6566,
+            "latency_ms": 204.6656000893563,
+            "vote_count": 0
+        },
+        {
+            "start_node": 4994,
+            "latency_ms": 204.23209993168712,
+            "vote_count": 19
+        },
+        {
+            "start_node": 3780,
+            "latency_ms": 205.22839995101094,
+            "vote_count": 3
+        },
+        {
+            "start_node": 1960,
+            "latency_ms": 101.72210005111992,
+            "vote_count": 1
+        },
+        {
+            "start_node": 4070,
+            "latency_ms": 103.65129983983934,
+            "vote_count": 111
+        },
+        {
+            "start_node": 5438,
+            "latency_ms": 101.77600011229515,
+            "vote_count": 1
+        },
+        {
+            "start_node": 2479,
+            "latency_ms": 205.6686000432819,
+            "vote_count": 0
+        },
+        {
+            "start_node": 7685,
+            "latency_ms": 204.2966999579221,
+            "vote_count": 13
+        },
+        {
+            "start_node": 56,
+            "latency_ms": 307.7553999610245,
+            "vote_count": 24
+        },
+        {
+            "start_node": 7132,
+            "latency_ms": 114.9581999052316,
+            "vote_count": 30
+        },
+        {
+            "start_node": 7647,
+            "latency_ms": 89.05460010282695,
+            "vote_count": 4
+        },
+        {
+            "start_node": 1423,
+            "latency_ms": 104.54249987378716,
+            "vote_count": 8
+        },
+        {
+            "start_node": 6532,
+            "latency_ms": 100.09219986386597,
+            "vote_count": 0
+        },
+        {
+            "start_node": 3809,
+            "latency_ms": 102.50330017879605,
+            "vote_count": 2
+        },
+        {
+            "start_node": 3041,
+            "latency_ms": 207.06250006332994,
+            "vote_count": 14
+        },
+        {
+            "start_node": 2477,
+            "latency_ms": 100.62360018491745,
+            "vote_count": 1
+        },
+        {
+            "start_node": 1386,
+            "latency_ms": 204.24219989217818,
+            "vote_count": 61
+        },
+        {
+            "start_node": 1913,
+            "latency_ms": 204.84920009039342,
+            "vote_count": 1
+        },
+        {
+            "start_node": 7175,
+            "latency_ms": 102.38879988901317,
+            "vote_count": 2
+        },
+        {
+            "start_node": 3011,
+            "latency_ms": 103.62389986403286,
+            "vote_count": 1
+        },
+        {
+            "start_node": 912,
+            "latency_ms": 203.5081998910755,
+            "vote_count": 9
+        },
+        {
+            "start_node": 826,
+            "latency_ms": 204.95510008186102,
+            "vote_count": 249
+        },
+        {
+            "start_node": 3404,
+            "latency_ms": 204.76959994994104,
+            "vote_count": 89
+        },
+        {
+            "start_node": 864,
+            "latency_ms": 204.7335000243038,
+            "vote_count": 0
+        },
+        {
+            "start_node": 3213,
+            "latency_ms": 101.71599988825619,
+            "vote_count": 1
+        },
+        {
+            "start_node": 8083,
+            "latency_ms": 205.21259983070195,
+            "vote_count": 0
+        },
+        {
+            "start_node": 3077,
+            "latency_ms": 204.83569987118244,
+            "vote_count": 4
+        },
+        {
+            "start_node": 5576,
+            "latency_ms": 204.36360011808574,
+            "vote_count": 1
+        },
+        {
+            "start_node": 2357,
+            "latency_ms": 205.3136001341045,
+            "vote_count": 12
+        },
+        {
+            "start_node": 7661,
+            "latency_ms": 205.72359999641776,
+            "vote_count": 4
+        },
+        {
+            "start_node": 376,
+            "latency_ms": 100.62489984557033,
+            "vote_count": 37
+        },
+        {
+            "start_node": 6843,
+            "latency_ms": 205.529399914667,
+            "vote_count": 1
+        },
+        {
+            "start_node": 4170,
+            "latency_ms": 306.7684001289308,
+            "vote_count": 1
+        },
+        {
+            "start_node": 4909,
+            "latency_ms": 205.58299985714257,
+            "vote_count": 2
+        },
+        {
+            "start_node": 1111,
+            "latency_ms": 204.87209991551936,
+            "vote_count": 60
+        },
+        {
+            "start_node": 3392,
+            "latency_ms": 204.71680001355708,
+            "vote_count": 33
+        },
+        {
+            "start_node": 706,
+            "latency_ms": 205.69229987449944,
+            "vote_count": 95
+        },
+        {
+            "start_node": 5068,
+            "latency_ms": 203.5433000419289,
+            "vote_count": 10
+        },
+        {
+            "start_node": 2615,
+            "latency_ms": 102.7349999640137,
+            "vote_count": 2
+        },
+        {
+            "start_node": 7894,
+            "latency_ms": 102.54199989140034,
+            "vote_count": 1
+        },
+        {
+            "start_node": 5816,
+            "latency_ms": 204.4428000226617,
+            "vote_count": 84
+        },
+        {
+            "start_node": 5717,
+            "latency_ms": 204.39299987629056,
+            "vote_count": 1
+        },
+        {
+            "start_node": 8225,
+            "latency_ms": 205.1355999428779,
+            "vote_count": 0
+        },
+        {
+            "start_node": 3235,
+            "latency_ms": 203.921299893409,
+            "vote_count": 1
+        },
+        {
+            "start_node": 5320,
+            "latency_ms": 103.03729982115328,
+            "vote_count": 11
+        },
+        {
+            "start_node": 1706,
+            "latency_ms": 205.04849986173213,
+            "vote_count": 4
+        },
+        {
+            "start_node": 6595,
+            "latency_ms": 204.68969992361963,
+            "vote_count": 12
+        },
+        {
+            "start_node": 622,
+            "latency_ms": 206.5318999812007,
+            "vote_count": 0
+        },
+        {
+            "start_node": 398,
+            "latency_ms": 101.38419992290437,
+            "vote_count": 7
+        },
+        {
+            "start_node": 6145,
+            "latency_ms": 101.64490016177297,
+            "vote_count": 1
+        },
+        {
+            "start_node": 2026,
+            "latency_ms": 115.17919995822012,
+            "vote_count": 1
+        },
+        {
+            "start_node": 7277,
+            "latency_ms": 120.00459991395473,
+            "vote_count": 4
+        },
+        {
+            "start_node": 2579,
+            "latency_ms": 174.37319993041456,
+            "vote_count": 0
+        },
+        {
+            "start_node": 714,
+            "latency_ms": 191.30990002304316,
+            "vote_count": 0
+        },
+        {
+            "start_node": 8157,
+            "latency_ms": 116.15290003828704,
+            "vote_count": 2
+        },
+        {
+            "start_node": 2071,
+            "latency_ms": 101.9206999335438,
+            "vote_count": 7
+        },
+        {
+            "start_node": 8277,
+            "latency_ms": 205.02479979768395,
+            "vote_count": 0
+        },
+        {
+            "start_node": 902,
+            "latency_ms": 205.0683000124991,
+            "vote_count": 2
+        },
+        {
+            "start_node": 3405,
+            "latency_ms": 103.33880013786256,
+            "vote_count": 1
+        },
+        {
+            "start_node": 2478,
+            "latency_ms": 203.25360004790127,
+            "vote_count": 6
+        },
+        {
+            "start_node": 4111,
+            "latency_ms": 205.09930001571774,
+            "vote_count": 16
+        },
+        {
+            "start_node": 5889,
+            "latency_ms": 207.74330012500286,
+            "vote_count": 1
+        },
+        {
+            "start_node": 7941,
+            "latency_ms": 99.28259998559952,
+            "vote_count": 1
+        },
+        {
+            "start_node": 3263,
+            "latency_ms": 102.51120012253523,
+            "vote_count": 1
+        },
+        {
+            "start_node": 1448,
+            "latency_ms": 115.21269986405969,
+            "vote_count": 1
+        },
+        {
+            "start_node": 3313,
+            "latency_ms": 89.21420015394688,
+            "vote_count": 5
+        },
+        {
+            "start_node": 3183,
+            "latency_ms": 101.92460007965565,
+            "vote_count": 2
+        },
+        {
+            "start_node": 1861,
+            "latency_ms": 104.59660016931593,
+            "vote_count": 0
+        },
+        {
+            "start_node": 6232,
+            "latency_ms": 203.36559996940196,
+            "vote_count": 3
+        },
+        {
+            "start_node": 2380,
+            "latency_ms": 102.49740001745522,
+            "vote_count": 1
+        },
+        {
+            "start_node": 6571,
+            "latency_ms": 102.2095000371337,
+            "vote_count": 0
+        },
+        {
+            "start_node": 6391,
+            "latency_ms": 1023.4419000335038,
+            "vote_count": 1
+        }
+    ]
+}

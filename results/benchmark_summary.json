@@ -1,0 +1,409 @@
+{
+  "benchmark": {
+    "dataset": {
+      "nodes": 7115,
+      "relationships": 103689
+    },
+    "databases": [
+      "neo4j",
+      "cognodb",
+      "memgraph",
+      "arcadedb",
+      "arangodb"
+    ]
+  },
+  "results": {
+    "neo4j": {
+      "ingestion": {
+        "nodes_loaded": 7115,
+        "relationships_loaded": 103689,
+        "ingestion_time_seconds": 446.2295674998313,
+        "nodes_per_second": 15.944707653202943,
+        "relationships_per_second": 232.36694193295293,
+        "verified_nodes": 7115,
+        "verified_relationships": 103689,
+        "verification_passed": true
+      },
+      "lookup": {
+        "indexed_properties": [
+          "User.nodeId"
+        ],
+        "point_lookup": {
+          "p50_ms": 190.25494996458292,
+          "p95_ms": 307.3683249298483
+        },
+        "indexed_lookup": {
+          "p50_ms": 164.03744998387992,
+          "p95_ms": 230.76771002961323
+        }
+      },
+      "traversal": {
+        "iterations": null,
+        "warmup_iterations": null,
+        "results": {
+          "1_hop": {
+            "iterations": 100,
+            "p50_ms": 144.45024996530265,
+            "p95_ms": 306.86263494426385
+          },
+          "2_hop": {
+            "iterations": 100,
+            "p50_ms": 204.72455001436174,
+            "p95_ms": 508.7591948918998
+          },
+          "3_hop": {
+            "iterations": 100,
+            "p50_ms": 352.60380001273006,
+            "p95_ms": 823.4903050819412
+          }
+        }
+      },
+      "aggregation": {
+        "iterations": 100,
+        "warmup_iterations": null,
+        "p50_ms": 199.20074997935444,
+        "p95_ms": 206.55842998530716,
+        "mean_ms": 169.06240999000147,
+        "min_ms": 86.97890001349151,
+        "max_ms": 1023.4419000335038
+      },
+      "mixed": {
+        "total_operations": 1000,
+        "reads": 800,
+        "writes": 200,
+        "workers": 10,
+        "elapsed_seconds": 18.950688400072977,
+        "throughput_ops_per_sec": 52.76853161683293,
+        "total": {
+          "p50_ms": 155.75260005425662,
+          "p95_ms": 306.90905012888834,
+          "mean_ms": 188.57878790562972,
+          "min_ms": 80.54360002279282,
+          "max_ms": 1726.8643002025783
+        },
+        "read": {
+          "p50_ms": 155.21569992415607,
+          "p95_ms": 308.4653201047331,
+          "mean_ms": 190.31503737991443,
+          "min_ms": 80.54360002279282,
+          "max_ms": 1726.8643002025783
+        },
+        "write": {
+          "p50_ms": 156.56399994622916,
+          "p95_ms": 255.56002489756713,
+          "mean_ms": 181.6337900084909,
+          "min_ms": 92.65039977617562,
+          "max_ms": 1576.6869999933988
+        },
+        "read_ratio": 0.8,
+        "write_ratio": 0.2
+      }
+    },
+    "cognodb": {
+      "ingestion": {
+        "nodes_loaded": 7115,
+        "relationships_loaded": 103689,
+        "ingestion_time_seconds": 159.7721,
+        "nodes_per_second": 44.53,
+        "relationships_per_second": 648.98,
+        "verified_nodes": null,
+        "verified_relationships": null,
+        "verification_passed": null
+      },
+      "lookup": {
+        "indexed_properties": [
+          "User.nodeId"
+        ],
+        "point_lookup": {
+          "p50_ms": 255.8763501001522,
+          "p95_ms": 264.1292500193231
+        },
+        "indexed_lookup": {
+          "p50_ms": 255.74575003702193,
+          "p95_ms": 260.92955988133326
+        }
+      },
+      "traversal": {
+        "iterations": null,
+        "warmup_iterations": null,
+        "results": {
+          "1_hop": {
+            "iterations": 100,
+            "p50_ms": 264.6792000159621,
+            "p95_ms": 268.6006499454379
+          },
+          "2_hop": {
+            "iterations": 100,
+            "p50_ms": 267.60755002032965,
+            "p95_ms": 563.708894921001
+          },
+          "3_hop": {
+            "iterations": 100,
+            "p50_ms": 562.4140499858186,
+            "p95_ms": 1808.7762599927373
+          }
+        }
+      },
+      "aggregation": {
+        "iterations": 100,
+        "warmup_iterations": null,
+        "p50_ms": 267.32400013133883,
+        "p95_ms": 270.3150049201213,
+        "mean_ms": 267.6616360107437,
+        "min_ms": 265.51429997198284,
+        "max_ms": 275.7757999934256
+      },
+      "mixed": {
+        "total_operations": 1000,
+        "reads": 800,
+        "writes": 200,
+        "workers": 10,
+        "elapsed_seconds": 26.658969399984926,
+        "throughput_ops_per_sec": 37.510827406575046,
+        "total": {
+          "p50_ms": 255.6229999754578,
+          "p95_ms": 268.6560100177303,
+          "mean_ms": 265.1890196027234,
+          "min_ms": 246.68620014563203,
+          "max_ms": 1320.3117998782545
+        },
+        "read": {
+          "p50_ms": 254.9392000073567,
+          "p95_ms": 268.39536001207307,
+          "mean_ms": 265.5576223769458,
+          "min_ms": 246.68620014563203,
+          "max_ms": 1320.3117998782545
+        },
+        "write": {
+          "p50_ms": 258.66150006186217,
+          "p95_ms": 271.35677500627935,
+          "mean_ms": 263.7146085058339,
+          "min_ms": 250.51099993288517,
+          "max_ms": 1281.8260001949966
+        },
+        "read_ratio": 0.8,
+        "write_ratio": 0.2
+      }
+    },
+    "memgraph": {
+      "ingestion": {
+        "nodes_loaded": 7115,
+        "relationships_loaded": 103689,
+        "ingestion_time_seconds": 830.0404140998144,
+        "nodes_per_second": 8.571871777732987,
+        "relationships_per_second": 124.92042343799798,
+        "verified_nodes": 7115,
+        "verified_relationships": 103689,
+        "verification_passed": true
+      },
+      "lookup": {
+        "indexed_properties": [
+          "User.nodeId"
+        ],
+        "point_lookup": {
+          "p50_ms": 1844.9899000115693,
+          "p95_ms": 2662.9268398392014
+        },
+        "indexed_lookup": {
+          "p50_ms": 2149.6329499641433,
+          "p95_ms": 2561.88261997886
+        }
+      },
+      "traversal": {
+        "iterations": null,
+        "warmup_iterations": null,
+        "results": {
+          "1_hop": {
+            "iterations": 100,
+            "p50_ms": 1201.5249498654157,
+            "p95_ms": 1265.7579251099378
+          },
+          "2_hop": {
+            "iterations": 100,
+            "p50_ms": 1228.3619000809267,
+            "p95_ms": 1253.1117398873903
+          },
+          "3_hop": {
+            "iterations": 100,
+            "p50_ms": 1228.9621999952942,
+            "p95_ms": 1541.2289101397619
+          }
+        }
+      },
+      "aggregation": {
+        "iterations": 100,
+        "warmup_iterations": null,
+        "p50_ms": 1223.276300006546,
+        "p95_ms": 1327.652754925657,
+        "mean_ms": 1212.4114930047654,
+        "min_ms": 997.8608000092208,
+        "max_ms": 3020.3821000177413
+      },
+      "mixed": {
+        "total_operations": 500,
+        "reads": 400,
+        "writes": 100,
+        "workers": 5,
+        "elapsed_seconds": 604.0094173001125,
+        "throughput_ops_per_sec": 0.8278016628200456,
+        "total": null,
+        "read": null,
+        "write": null
+      }
+    },
+    "arcadedb": {
+      "ingestion": {
+        "nodes_loaded": 7115,
+        "relationships_loaded": 103689,
+        "ingestion_time_seconds": 3033.0887,
+        "nodes_per_second": 2.35,
+        "relationships_per_second": 34.19,
+        "verified_nodes": 7115,
+        "verified_relationships": 103689,
+        "verification_passed": true
+      },
+      "lookup": {
+        "indexed_properties": null,
+        "point_lookup": {
+          "p50_ms": 1.4852499589323997,
+          "p95_ms": 2.2347599966451526
+        },
+        "indexed_lookup": {
+          "p50_ms": 1.43474992364645,
+          "p95_ms": 2.202315116301179
+        }
+      },
+      "traversal": {
+        "iterations": 100,
+        "warmup_iterations": 20,
+        "results": {
+          "1_hop": {
+            "iterations": 100,
+            "p50_ms": 3.331499989144504,
+            "p95_ms": 7.794199988711625
+          },
+          "2_hop": {
+            "iterations": 100,
+            "p50_ms": 6.28380011767149,
+            "p95_ms": 153.22949490509927
+          },
+          "3_hop": {
+            "iterations": 100,
+            "p50_ms": 9.654850116930902,
+            "p95_ms": 804.4308749726042
+          }
+        }
+      },
+      "aggregation": {
+        "iterations": 100,
+        "warmup_iterations": 20,
+        "p50_ms": 1.1784499511122704,
+        "p95_ms": 1.4948649681173265,
+        "mean_ms": 1.2285389984026551,
+        "min_ms": 0.924200052395463,
+        "max_ms": 2.0566999446600676
+      },
+      "mixed": {
+        "total_operations": 500,
+        "reads": 400,
+        "writes": 100,
+        "workers": 5,
+        "elapsed_seconds": 3.615573599934578,
+        "throughput_ops_per_sec": 138.29064356732974,
+        "total": {
+          "p50_ms": 3.7473998963832855,
+          "p95_ms": 155.08025009185076
+        },
+        "read": {
+          "p50_ms": 3.3785999985411763,
+          "p95_ms": 6.395200174301863
+        },
+        "write": {
+          "p50_ms": 95.85790010169148,
+          "p95_ms": 661.0900850151666
+        }
+      }
+    },
+    "arangodb": {
+      "ingestion": {
+        "nodes_loaded": 7115,
+        "relationships_loaded": 103689,
+        "ingestion_time_seconds": 12.3772,
+        "nodes_per_second": 574.85,
+        "relationships_per_second": 8377.45,
+        "verified_nodes": 7115,
+        "verified_relationships": 103689,
+        "verification_passed": true
+      },
+      "lookup": {
+        "indexed_properties": null,
+        "point_lookup": {
+          "p50_ms": 48.15005010459572,
+          "p95_ms": 52.66624992946163
+        },
+        "indexed_lookup": {
+          "p50_ms": 48.02114993799478,
+          "p95_ms": 48.89366511488333
+        }
+      },
+      "traversal": {
+        "iterations": 50,
+        "warmup_iterations": 10,
+        "results": {
+          "1_hop": {
+            "iterations": 50,
+            "p50_ms": 51.04155000299215,
+            "p95_ms": 55.08118491852656
+          },
+          "2_hop": {
+            "iterations": 50,
+            "p50_ms": 50.82380003295839,
+            "p95_ms": 71.46575995720923
+          },
+          "3_hop": {
+            "iterations": 50,
+            "p50_ms": 231.5414500189945,
+            "p95_ms": 3181.64198002778
+          }
+        }
+      },
+      "aggregation": {
+        "iterations": 100,
+        "warmup_iterations": 20,
+        "p50_ms": 45.9849500330165,
+        "p95_ms": 49.91468506632373,
+        "mean_ms": 46.20363799389452,
+        "min_ms": 43.38430007919669,
+        "max_ms": 52.037900080904365
+      },
+      "mixed": {
+        "total_operations": 500,
+        "reads": 400,
+        "writes": 100,
+        "workers": 5,
+        "elapsed_seconds": 4.539368399884552,
+        "throughput_ops_per_sec": 110.14748219437672,
+        "total": {
+          "p50_ms": 44.069900061003864,
+          "p95_ms": 50.51217996515334
+        },
+        "read": {
+          "p50_ms": 43.98675006814301,
+          "p95_ms": 44.766865111887455
+        },
+        "write": {
+          "p50_ms": 47.566200024448335,
+          "p95_ms": 57.83166512846947
+        }
+      }
+    }
+  },
+  "methodology_notes": [
+    "Neo4j and CognoDB mixed workloads used 1000 operations, 800 reads, 200 writes, and 10 workers.",
+    "Memgraph, ArcadeDB, and ArangoDB mixed workloads used 500 operations, 400 reads, 100 writes, and 5 workers.",
+    "ArangoDB traversal used 50 measured iterations and 10 warm-up iterations.",
+    "Neo4j and CognoDB traversal results are stored as lists in the raw files; the normalized summary preserves their per-hop iteration counts.",
+    "Some raw result files omit warm-up metadata for aggregation; the summary leaves those fields null rather than inventing values.",
+    "Neo4j lookup data in the supplied archive is valid Neo4j data; it is not duplicated CognoDB data."
+  ]
+}

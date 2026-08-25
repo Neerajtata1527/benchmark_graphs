@@ -1,0 +1,1536 @@
+[
+    {
+        "database": "neo4j",
+        "hop": 1,
+        "iterations": 100,
+        "p50_ms": 144.45024996530265,
+        "p95_ms": 306.86263494426385,
+        "mean_ms": 166.89122500363737,
+        "min_ms": 76.71090005896986,
+        "max_ms": 1024.4521999265999,
+        "measurements": [
+            {
+                "start_node": 5931,
+                "latency_ms": 101.3368999119848,
+                "result_count": 0
+            },
+            {
+                "start_node": 991,
+                "latency_ms": 205.35270008258522,
+                "result_count": 0
+            },
+            {
+                "start_node": 215,
+                "latency_ms": 222.43870003148913,
+                "result_count": 100
+            },
+            {
+                "start_node": 6967,
+                "latency_ms": 186.4852998405695,
+                "result_count": 0
+            },
+            {
+                "start_node": 2453,
+                "latency_ms": 307.0589997805655,
+                "result_count": 1
+            },
+            {
+                "start_node": 2184,
+                "latency_ms": 204.80760000646114,
+                "result_count": 3
+            },
+            {
+                "start_node": 1984,
+                "latency_ms": 307.747800135985,
+                "result_count": 7
+            },
+            {
+                "start_node": 1244,
+                "latency_ms": 204.72479984164238,
+                "result_count": 2
+            },
+            {
+                "start_node": 6914,
+                "latency_ms": 222.21269994042814,
+                "result_count": 95
+            },
+            {
+                "start_node": 914,
+                "latency_ms": 289.15959992446005,
+                "result_count": 7
+            },
+            {
+                "start_node": 6301,
+                "latency_ms": 308.3915999159217,
+                "result_count": 1
+            },
+            {
+                "start_node": 6958,
+                "latency_ms": 100.85029993206263,
+                "result_count": 2
+            },
+            {
+                "start_node": 4999,
+                "latency_ms": 103.0264999717474,
+                "result_count": 0
+            },
+            {
+                "start_node": 776,
+                "latency_ms": 204.9925997853279,
+                "result_count": 1
+            },
+            {
+                "start_node": 5454,
+                "latency_ms": 111.53240012936294,
+                "result_count": 19
+            },
+            {
+                "start_node": 3803,
+                "latency_ms": 98.77469995990396,
+                "result_count": 10
+            },
+            {
+                "start_node": 275,
+                "latency_ms": 111.20680021122098,
+                "result_count": 56
+            },
+            {
+                "start_node": 257,
+                "latency_ms": 100.5335000809282,
+                "result_count": 8
+            },
+            {
+                "start_node": 837,
+                "latency_ms": 98.72720018029213,
+                "result_count": 4
+            },
+            {
+                "start_node": 1943,
+                "latency_ms": 99.58000015467405,
+                "result_count": 3
+            },
+            {
+                "start_node": 2069,
+                "latency_ms": 127.41509987972677,
+                "result_count": 17
+            },
+            {
+                "start_node": 4618,
+                "latency_ms": 82.98740000464022,
+                "result_count": 4
+            },
+            {
+                "start_node": 5559,
+                "latency_ms": 76.71090005896986,
+                "result_count": 0
+            },
+            {
+                "start_node": 230,
+                "latency_ms": 197.52829987555742,
+                "result_count": 6
+            },
+            {
+                "start_node": 5158,
+                "latency_ms": 131.7207000683993,
+                "result_count": 1
+            },
+            {
+                "start_node": 1761,
+                "latency_ms": 94.75109982304275,
+                "result_count": 2
+            },
+            {
+                "start_node": 6703,
+                "latency_ms": 203.36260017938912,
+                "result_count": 1
+            },
+            {
+                "start_node": 6030,
+                "latency_ms": 103.26569993048906,
+                "result_count": 1
+            },
+            {
+                "start_node": 6566,
+                "latency_ms": 92.88780018687248,
+                "result_count": 0
+            },
+            {
+                "start_node": 4994,
+                "latency_ms": 112.9646000918001,
+                "result_count": 19
+            },
+            {
+                "start_node": 3780,
+                "latency_ms": 103.60469995066524,
+                "result_count": 3
+            },
+            {
+                "start_node": 1960,
+                "latency_ms": 202.48629990965128,
+                "result_count": 1
+            },
+            {
+                "start_node": 4070,
+                "latency_ms": 317.69219995476305,
+                "result_count": 111
+            },
+            {
+                "start_node": 5438,
+                "latency_ms": 93.47079996950924,
+                "result_count": 1
+            },
+            {
+                "start_node": 2479,
+                "latency_ms": 103.23869995772839,
+                "result_count": 0
+            },
+            {
+                "start_node": 7685,
+                "latency_ms": 202.2871000226587,
+                "result_count": 13
+            },
+            {
+                "start_node": 56,
+                "latency_ms": 120.33080006949604,
+                "result_count": 24
+            },
+            {
+                "start_node": 7132,
+                "latency_ms": 105.15009984374046,
+                "result_count": 30
+            },
+            {
+                "start_node": 7647,
+                "latency_ms": 95.87269998155534,
+                "result_count": 4
+            },
+            {
+                "start_node": 1423,
+                "latency_ms": 89.27319990471005,
+                "result_count": 8
+            },
+            {
+                "start_node": 6532,
+                "latency_ms": 203.85279995389283,
+                "result_count": 0
+            },
+            {
+                "start_node": 3809,
+                "latency_ms": 103.89190004207194,
+                "result_count": 2
+            },
+            {
+                "start_node": 3041,
+                "latency_ms": 101.83280007913709,
+                "result_count": 14
+            },
+            {
+                "start_node": 2477,
+                "latency_ms": 203.88729986734688,
+                "result_count": 1
+            },
+            {
+                "start_node": 1386,
+                "latency_ms": 107.48200002126396,
+                "result_count": 61
+            },
+            {
+                "start_node": 1913,
+                "latency_ms": 129.68310015276074,
+                "result_count": 1
+            },
+            {
+                "start_node": 7175,
+                "latency_ms": 85.26610000990331,
+                "result_count": 2
+            },
+            {
+                "start_node": 3011,
+                "latency_ms": 86.42140007577837,
+                "result_count": 1
+            },
+            {
+                "start_node": 912,
+                "latency_ms": 103.68880000896752,
+                "result_count": 9
+            },
+            {
+                "start_node": 826,
+                "latency_ms": 222.98100008629262,
+                "result_count": 249
+            },
+            {
+                "start_node": 3404,
+                "latency_ms": 197.69660010933876,
+                "result_count": 89
+            },
+            {
+                "start_node": 864,
+                "latency_ms": 90.51189990714192,
+                "result_count": 0
+            },
+            {
+                "start_node": 3213,
+                "latency_ms": 205.0459999591112,
+                "result_count": 1
+            },
+            {
+                "start_node": 8083,
+                "latency_ms": 101.4537001028657,
+                "result_count": 0
+            },
+            {
+                "start_node": 3077,
+                "latency_ms": 102.63739991933107,
+                "result_count": 4
+            },
+            {
+                "start_node": 5576,
+                "latency_ms": 205.43229999020696,
+                "result_count": 1
+            },
+            {
+                "start_node": 2357,
+                "latency_ms": 93.0377000477165,
+                "result_count": 12
+            },
+            {
+                "start_node": 7661,
+                "latency_ms": 112.74100001901388,
+                "result_count": 4
+            },
+            {
+                "start_node": 376,
+                "latency_ms": 97.28379989974201,
+                "result_count": 37
+            },
+            {
+                "start_node": 6843,
+                "latency_ms": 116.17540009319782,
+                "result_count": 1
+            },
+            {
+                "start_node": 4170,
+                "latency_ms": 95.26830003596842,
+                "result_count": 1
+            },
+            {
+                "start_node": 4909,
+                "latency_ms": 202.5377000682056,
+                "result_count": 2
+            },
+            {
+                "start_node": 1111,
+                "latency_ms": 207.3415000922978,
+                "result_count": 60
+            },
+            {
+                "start_node": 3392,
+                "latency_ms": 203.47049995325506,
+                "result_count": 33
+            },
+            {
+                "start_node": 706,
+                "latency_ms": 208.53159995749593,
+                "result_count": 95
+            },
+            {
+                "start_node": 5068,
+                "latency_ms": 199.78790008462965,
+                "result_count": 10
+            },
+            {
+                "start_node": 2615,
+                "latency_ms": 204.32140002958477,
+                "result_count": 2
+            },
+            {
+                "start_node": 7894,
+                "latency_ms": 205.1486000418663,
+                "result_count": 1
+            },
+            {
+                "start_node": 5816,
+                "latency_ms": 164.18519988656044,
+                "result_count": 84
+            },
+            {
+                "start_node": 5717,
+                "latency_ms": 142.6981999538839,
+                "result_count": 1
+            },
+            {
+                "start_node": 8225,
+                "latency_ms": 181.31459993310273,
+                "result_count": 0
+            },
+            {
+                "start_node": 3235,
+                "latency_ms": 126.17830000817776,
+                "result_count": 1
+            },
+            {
+                "start_node": 5320,
+                "latency_ms": 206.1713000293821,
+                "result_count": 11
+            },
+            {
+                "start_node": 1706,
+                "latency_ms": 203.27900000847876,
+                "result_count": 4
+            },
+            {
+                "start_node": 6595,
+                "latency_ms": 206.0613001231104,
+                "result_count": 12
+            },
+            {
+                "start_node": 622,
+                "latency_ms": 100.92889983206987,
+                "result_count": 0
+            },
+            {
+                "start_node": 398,
+                "latency_ms": 146.2022999767214,
+                "result_count": 7
+            },
+            {
+                "start_node": 6145,
+                "latency_ms": 168.1528000626713,
+                "result_count": 1
+            },
+            {
+                "start_node": 2026,
+                "latency_ms": 95.3656998462975,
+                "result_count": 1
+            },
+            {
+                "start_node": 7277,
+                "latency_ms": 204.23340005800128,
+                "result_count": 4
+            },
+            {
+                "start_node": 2579,
+                "latency_ms": 198.27720010653138,
+                "result_count": 0
+            },
+            {
+                "start_node": 714,
+                "latency_ms": 109.02510001324117,
+                "result_count": 0
+            },
+            {
+                "start_node": 8157,
+                "latency_ms": 205.4864999372512,
+                "result_count": 2
+            },
+            {
+                "start_node": 2071,
+                "latency_ms": 204.32869996875525,
+                "result_count": 7
+            },
+            {
+                "start_node": 8277,
+                "latency_ms": 103.02450018934906,
+                "result_count": 0
+            },
+            {
+                "start_node": 902,
+                "latency_ms": 101.84319992549717,
+                "result_count": 2
+            },
+            {
+                "start_node": 3405,
+                "latency_ms": 101.72480018809438,
+                "result_count": 1
+            },
+            {
+                "start_node": 2478,
+                "latency_ms": 205.95670002512634,
+                "result_count": 6
+            },
+            {
+                "start_node": 4111,
+                "latency_ms": 102.57349978201091,
+                "result_count": 16
+            },
+            {
+                "start_node": 5889,
+                "latency_ms": 101.6836001072079,
+                "result_count": 1
+            },
+            {
+                "start_node": 7941,
+                "latency_ms": 204.87769995816052,
+                "result_count": 1
+            },
+            {
+                "start_node": 3263,
+                "latency_ms": 204.29720007814467,
+                "result_count": 1
+            },
+            {
+                "start_node": 1448,
+                "latency_ms": 205.21760010160506,
+                "result_count": 1
+            },
+            {
+                "start_node": 3313,
+                "latency_ms": 205.5041000712663,
+                "result_count": 5
+            },
+            {
+                "start_node": 3183,
+                "latency_ms": 204.55639995634556,
+                "result_count": 2
+            },
+            {
+                "start_node": 1861,
+                "latency_ms": 203.6632001399994,
+                "result_count": 0
+            },
+            {
+                "start_node": 6232,
+                "latency_ms": 171.8276001047343,
+                "result_count": 3
+            },
+            {
+                "start_node": 2380,
+                "latency_ms": 135.82740002311766,
+                "result_count": 1
+            },
+            {
+                "start_node": 6571,
+                "latency_ms": 1024.4521999265999,
+                "result_count": 0
+            },
+            {
+                "start_node": 6391,
+                "latency_ms": 306.85229995287955,
+                "result_count": 1
+            }
+        ]
+    },
+    {
+        "hop": 2,
+        "iterations": 100,
+        "p50_ms": 204.72455001436174,
+        "p95_ms": 508.7591948918998,
+        "mean_ms": 239.47406697785482,
+        "min_ms": 101.38190002180636,
+        "max_ms": 634.7942999564111,
+        "measurements": [
+            {
+                "start_node": 5931,
+                "latency_ms": 197.72100006230175,
+                "result_count": 0
+            },
+            {
+                "start_node": 991,
+                "latency_ms": 307.0741000119597,
+                "result_count": 0
+            },
+            {
+                "start_node": 215,
+                "latency_ms": 457.683099899441,
+                "result_count": 1359
+            },
+            {
+                "start_node": 6967,
+                "latency_ms": 157.47340000234544,
+                "result_count": 0
+            },
+            {
+                "start_node": 2453,
+                "latency_ms": 306.1118999030441,
+                "result_count": 0
+            },
+            {
+                "start_node": 2184,
+                "latency_ms": 209.08519998192787,
+                "result_count": 84
+            },
+            {
+                "start_node": 1984,
+                "latency_ms": 319.8000001721084,
+                "result_count": 380
+            },
+            {
+                "start_node": 1244,
+                "latency_ms": 192.1979000326246,
+                "result_count": 91
+            },
+            {
+                "start_node": 6914,
+                "latency_ms": 176.82850011624396,
+                "result_count": 927
+            },
+            {
+                "start_node": 914,
+                "latency_ms": 254.9940999597311,
+                "result_count": 343
+            },
+            {
+                "start_node": 6301,
+                "latency_ms": 103.35869994014502,
+                "result_count": 0
+            },
+            {
+                "start_node": 6958,
+                "latency_ms": 308.68829996325076,
+                "result_count": 230
+            },
+            {
+                "start_node": 4999,
+                "latency_ms": 114.7140001412481,
+                "result_count": 0
+            },
+            {
+                "start_node": 776,
+                "latency_ms": 163.65110012702644,
+                "result_count": 4
+            },
+            {
+                "start_node": 5454,
+                "latency_ms": 223.0140999890864,
+                "result_count": 227
+            },
+            {
+                "start_node": 3803,
+                "latency_ms": 199.65990004129708,
+                "result_count": 195
+            },
+            {
+                "start_node": 275,
+                "latency_ms": 520.5412998329848,
+                "result_count": 1279
+            },
+            {
+                "start_node": 257,
+                "latency_ms": 295.56199978105724,
+                "result_count": 134
+            },
+            {
+                "start_node": 837,
+                "latency_ms": 195.75710012577474,
+                "result_count": 32
+            },
+            {
+                "start_node": 1943,
+                "latency_ms": 314.324599923566,
+                "result_count": 158
+            },
+            {
+                "start_node": 2069,
+                "latency_ms": 529.0661999024451,
+                "result_count": 441
+            },
+            {
+                "start_node": 4618,
+                "latency_ms": 197.43820000439882,
+                "result_count": 334
+            },
+            {
+                "start_node": 5559,
+                "latency_ms": 292.4862001091242,
+                "result_count": 0
+            },
+            {
+                "start_node": 230,
+                "latency_ms": 228.7215997930616,
+                "result_count": 314
+            },
+            {
+                "start_node": 5158,
+                "latency_ms": 176.2868999503553,
+                "result_count": 5
+            },
+            {
+                "start_node": 1761,
+                "latency_ms": 206.49130013771355,
+                "result_count": 5
+            },
+            {
+                "start_node": 6703,
+                "latency_ms": 177.26949998177588,
+                "result_count": 31
+            },
+            {
+                "start_node": 6030,
+                "latency_ms": 214.23319983296096,
+                "result_count": 68
+            },
+            {
+                "start_node": 6566,
+                "latency_ms": 154.21089995652437,
+                "result_count": 0
+            },
+            {
+                "start_node": 4994,
+                "latency_ms": 172.76819981634617,
+                "result_count": 561
+            },
+            {
+                "start_node": 3780,
+                "latency_ms": 124.75720001384616,
+                "result_count": 22
+            },
+            {
+                "start_node": 1960,
+                "latency_ms": 179.42960001528263,
+                "result_count": 0
+            },
+            {
+                "start_node": 4070,
+                "latency_ms": 515.6864998862147,
+                "result_count": 1455
+            },
+            {
+                "start_node": 5438,
+                "latency_ms": 304.5836000237614,
+                "result_count": 39
+            },
+            {
+                "start_node": 2479,
+                "latency_ms": 203.84930004365742,
+                "result_count": 0
+            },
+            {
+                "start_node": 7685,
+                "latency_ms": 195.59379993006587,
+                "result_count": 318
+            },
+            {
+                "start_node": 56,
+                "latency_ms": 389.132599812001,
+                "result_count": 1065
+            },
+            {
+                "start_node": 7132,
+                "latency_ms": 207.3242999613285,
+                "result_count": 443
+            },
+            {
+                "start_node": 7647,
+                "latency_ms": 242.54640005528927,
+                "result_count": 77
+            },
+            {
+                "start_node": 1423,
+                "latency_ms": 415.9072998445481,
+                "result_count": 264
+            },
+            {
+                "start_node": 6532,
+                "latency_ms": 185.7664999552071,
+                "result_count": 0
+            },
+            {
+                "start_node": 3809,
+                "latency_ms": 205.59979998506606,
+                "result_count": 4
+            },
+            {
+                "start_node": 3041,
+                "latency_ms": 217.57249999791384,
+                "result_count": 667
+            },
+            {
+                "start_node": 2477,
+                "latency_ms": 152.928699972108,
+                "result_count": 0
+            },
+            {
+                "start_node": 1386,
+                "latency_ms": 201.4353999402374,
+                "result_count": 821
+            },
+            {
+                "start_node": 1913,
+                "latency_ms": 169.93219987489283,
+                "result_count": 9
+            },
+            {
+                "start_node": 7175,
+                "latency_ms": 102.40079998038709,
+                "result_count": 92
+            },
+            {
+                "start_node": 3011,
+                "latency_ms": 131.56089978292584,
+                "result_count": 11
+            },
+            {
+                "start_node": 912,
+                "latency_ms": 164.35550013557076,
+                "result_count": 162
+            },
+            {
+                "start_node": 826,
+                "latency_ms": 436.205199919641,
+                "result_count": 1640
+            },
+            {
+                "start_node": 3404,
+                "latency_ms": 482.3880000039935,
+                "result_count": 1196
+            },
+            {
+                "start_node": 864,
+                "latency_ms": 192.37830000929534,
+                "result_count": 0
+            },
+            {
+                "start_node": 3213,
+                "latency_ms": 323.01210006698966,
+                "result_count": 241
+            },
+            {
+                "start_node": 8083,
+                "latency_ms": 189.24949993379414,
+                "result_count": 0
+            },
+            {
+                "start_node": 3077,
+                "latency_ms": 217.27459994144738,
+                "result_count": 274
+            },
+            {
+                "start_node": 5576,
+                "latency_ms": 194.4611999206245,
+                "result_count": 34
+            },
+            {
+                "start_node": 2357,
+                "latency_ms": 328.1241999939084,
+                "result_count": 367
+            },
+            {
+                "start_node": 7661,
+                "latency_ms": 184.19599998742342,
+                "result_count": 259
+            },
+            {
+                "start_node": 376,
+                "latency_ms": 159.59039982408285,
+                "result_count": 949
+            },
+            {
+                "start_node": 6843,
+                "latency_ms": 145.68360010161996,
+                "result_count": 30
+            },
+            {
+                "start_node": 4170,
+                "latency_ms": 101.38190002180636,
+                "result_count": 0
+            },
+            {
+                "start_node": 4909,
+                "latency_ms": 103.73840015381575,
+                "result_count": 15
+            },
+            {
+                "start_node": 1111,
+                "latency_ms": 634.7942999564111,
+                "result_count": 1527
+            },
+            {
+                "start_node": 3392,
+                "latency_ms": 543.1583998724818,
+                "result_count": 844
+            },
+            {
+                "start_node": 706,
+                "latency_ms": 374.7690999880433,
+                "result_count": 1326
+            },
+            {
+                "start_node": 5068,
+                "latency_ms": 310.0031998474151,
+                "result_count": 335
+            },
+            {
+                "start_node": 2615,
+                "latency_ms": 182.14079993776977,
+                "result_count": 0
+            },
+            {
+                "start_node": 7894,
+                "latency_ms": 114.411799935624,
+                "result_count": 95
+            },
+            {
+                "start_node": 5816,
+                "latency_ms": 508.39459989219904,
+                "result_count": 1399
+            },
+            {
+                "start_node": 5717,
+                "latency_ms": 144.17159999720752,
+                "result_count": 146
+            },
+            {
+                "start_node": 8225,
+                "latency_ms": 155.44810006394982,
+                "result_count": 0
+            },
+            {
+                "start_node": 3235,
+                "latency_ms": 203.48430005833507,
+                "result_count": 0
+            },
+            {
+                "start_node": 5320,
+                "latency_ms": 230.0279000774026,
+                "result_count": 339
+            },
+            {
+                "start_node": 1706,
+                "latency_ms": 197.9378000833094,
+                "result_count": 84
+            },
+            {
+                "start_node": 6595,
+                "latency_ms": 309.4543998595327,
+                "result_count": 275
+            },
+            {
+                "start_node": 622,
+                "latency_ms": 184.57229994237423,
+                "result_count": 0
+            },
+            {
+                "start_node": 398,
+                "latency_ms": 220.13300005346537,
+                "result_count": 204
+            },
+            {
+                "start_node": 6145,
+                "latency_ms": 189.9858999531716,
+                "result_count": 0
+            },
+            {
+                "start_node": 2026,
+                "latency_ms": 178.87750011868775,
+                "result_count": 7
+            },
+            {
+                "start_node": 7277,
+                "latency_ms": 233.38230000808835,
+                "result_count": 61
+            },
+            {
+                "start_node": 2579,
+                "latency_ms": 202.04770006239414,
+                "result_count": 0
+            },
+            {
+                "start_node": 714,
+                "latency_ms": 306.61660013720393,
+                "result_count": 0
+            },
+            {
+                "start_node": 8157,
+                "latency_ms": 103.46369980834424,
+                "result_count": 3
+            },
+            {
+                "start_node": 2071,
+                "latency_ms": 117.61599988676608,
+                "result_count": 172
+            },
+            {
+                "start_node": 8277,
+                "latency_ms": 292.46509983204305,
+                "result_count": 0
+            },
+            {
+                "start_node": 902,
+                "latency_ms": 207.91639992967248,
+                "result_count": 35
+            },
+            {
+                "start_node": 3405,
+                "latency_ms": 301.85410007834435,
+                "result_count": 0
+            },
+            {
+                "start_node": 2478,
+                "latency_ms": 104.48249988257885,
+                "result_count": 143
+            },
+            {
+                "start_node": 4111,
+                "latency_ms": 126.13280001096427,
+                "result_count": 369
+            },
+            {
+                "start_node": 5889,
+                "latency_ms": 282.4159001465887,
+                "result_count": 0
+            },
+            {
+                "start_node": 7941,
+                "latency_ms": 205.87840001098812,
+                "result_count": 15
+            },
+            {
+                "start_node": 3263,
+                "latency_ms": 305.4935000836849,
+                "result_count": 0
+            },
+            {
+                "start_node": 1448,
+                "latency_ms": 215.75589990243316,
+                "result_count": 181
+            },
+            {
+                "start_node": 3313,
+                "latency_ms": 223.29639992676675,
+                "result_count": 415
+            },
+            {
+                "start_node": 3183,
+                "latency_ms": 198.4325998928398,
+                "result_count": 313
+            },
+            {
+                "start_node": 1861,
+                "latency_ms": 114.56110002472997,
+                "result_count": 0
+            },
+            {
+                "start_node": 6232,
+                "latency_ms": 247.0614998601377,
+                "result_count": 153
+            },
+            {
+                "start_node": 2380,
+                "latency_ms": 236.85090010985732,
+                "result_count": 121
+            },
+            {
+                "start_node": 6571,
+                "latency_ms": 301.2929998803884,
+                "result_count": 0
+            },
+            {
+                "start_node": 6391,
+                "latency_ms": 203.36650009267032,
+                "result_count": 0
+            }
+        ]
+    },
+    {
+        "hop": 3,
+        "iterations": 100,
+        "p50_ms": 352.60380001273006,
+        "p95_ms": 823.4903050819412,
+        "mean_ms": 395.95150901470333,
+        "min_ms": 95.67570011131465,
+        "max_ms": 1143.8488001003861,
+        "measurements": [
+            {
+                "start_node": 5931,
+                "latency_ms": 160.52060015499592,
+                "result_count": 0
+            },
+            {
+                "start_node": 991,
+                "latency_ms": 205.4272999521345,
+                "result_count": 0
+            },
+            {
+                "start_node": 215,
+                "latency_ms": 627.0402001682669,
+                "result_count": 2281
+            },
+            {
+                "start_node": 6967,
+                "latency_ms": 191.68110005557537,
+                "result_count": 0
+            },
+            {
+                "start_node": 2453,
+                "latency_ms": 102.75570000521839,
+                "result_count": 0
+            },
+            {
+                "start_node": 2184,
+                "latency_ms": 432.8634000848979,
+                "result_count": 1284
+            },
+            {
+                "start_node": 1984,
+                "latency_ms": 435.0628999527544,
+                "result_count": 1905
+            },
+            {
+                "start_node": 1244,
+                "latency_ms": 357.4946001172066,
+                "result_count": 1514
+            },
+            {
+                "start_node": 6914,
+                "latency_ms": 515.9334000200033,
+                "result_count": 2024
+            },
+            {
+                "start_node": 914,
+                "latency_ms": 355.3043999709189,
+                "result_count": 1921
+            },
+            {
+                "start_node": 6301,
+                "latency_ms": 152.93760015629232,
+                "result_count": 0
+            },
+            {
+                "start_node": 6958,
+                "latency_ms": 371.0970999673009,
+                "result_count": 1719
+            },
+            {
+                "start_node": 4999,
+                "latency_ms": 114.7044999524951,
+                "result_count": 0
+            },
+            {
+                "start_node": 776,
+                "latency_ms": 130.55930007249117,
+                "result_count": 64
+            },
+            {
+                "start_node": 5454,
+                "latency_ms": 447.3333000205457,
+                "result_count": 1597
+            },
+            {
+                "start_node": 3803,
+                "latency_ms": 831.0426000971347,
+                "result_count": 1803
+            },
+            {
+                "start_node": 275,
+                "latency_ms": 481.78740008734167,
+                "result_count": 2277
+            },
+            {
+                "start_node": 257,
+                "latency_ms": 439.0784001443535,
+                "result_count": 1597
+            },
+            {
+                "start_node": 837,
+                "latency_ms": 191.4516999386251,
+                "result_count": 722
+            },
+            {
+                "start_node": 1943,
+                "latency_ms": 412.7298998646438,
+                "result_count": 1614
+            },
+            {
+                "start_node": 2069,
+                "latency_ms": 570.2303000725806,
+                "result_count": 2003
+            },
+            {
+                "start_node": 4618,
+                "latency_ms": 349.90320005454123,
+                "result_count": 1903
+            },
+            {
+                "start_node": 5559,
+                "latency_ms": 97.14469988830388,
+                "result_count": 0
+            },
+            {
+                "start_node": 230,
+                "latency_ms": 310.990700032562,
+                "result_count": 1987
+            },
+            {
+                "start_node": 5158,
+                "latency_ms": 180.76569982804358,
+                "result_count": 162
+            },
+            {
+                "start_node": 1761,
+                "latency_ms": 187.10450013168156,
+                "result_count": 8
+            },
+            {
+                "start_node": 6703,
+                "latency_ms": 213.4028000291437,
+                "result_count": 359
+            },
+            {
+                "start_node": 6030,
+                "latency_ms": 404.80629983358085,
+                "result_count": 1048
+            },
+            {
+                "start_node": 6566,
+                "latency_ms": 110.01780000515282,
+                "result_count": 0
+            },
+            {
+                "start_node": 4994,
+                "latency_ms": 448.21149995550513,
+                "result_count": 1763
+            },
+            {
+                "start_node": 3780,
+                "latency_ms": 148.2285000383854,
+                "result_count": 667
+            },
+            {
+                "start_node": 1960,
+                "latency_ms": 168.97350014187396,
+                "result_count": 0
+            },
+            {
+                "start_node": 4070,
+                "latency_ms": 780.1987000275403,
+                "result_count": 2292
+            },
+            {
+                "start_node": 5438,
+                "latency_ms": 498.9198998082429,
+                "result_count": 1283
+            },
+            {
+                "start_node": 2479,
+                "latency_ms": 296.08430014923215,
+                "result_count": 0
+            },
+            {
+                "start_node": 7685,
+                "latency_ms": 549.4560999795794,
+                "result_count": 1694
+            },
+            {
+                "start_node": 56,
+                "latency_ms": 897.6576998829842,
+                "result_count": 2233
+            },
+            {
+                "start_node": 7132,
+                "latency_ms": 549.9652000144124,
+                "result_count": 1816
+            },
+            {
+                "start_node": 7647,
+                "latency_ms": 311.92540004849434,
+                "result_count": 1164
+            },
+            {
+                "start_node": 1423,
+                "latency_ms": 386.02009997703135,
+                "result_count": 1695
+            },
+            {
+                "start_node": 6532,
+                "latency_ms": 168.5666001867503,
+                "result_count": 0
+            },
+            {
+                "start_node": 3809,
+                "latency_ms": 210.34489991143346,
+                "result_count": 71
+            },
+            {
+                "start_node": 3041,
+                "latency_ms": 823.3964000828564,
+                "result_count": 2205
+            },
+            {
+                "start_node": 2477,
+                "latency_ms": 502.66369991004467,
+                "result_count": 0
+            },
+            {
+                "start_node": 1386,
+                "latency_ms": 825.2745000645518,
+                "result_count": 2152
+            },
+            {
+                "start_node": 1913,
+                "latency_ms": 320.7609998062253,
+                "result_count": 363
+            },
+            {
+                "start_node": 7175,
+                "latency_ms": 510.42679999955,
+                "result_count": 1217
+            },
+            {
+                "start_node": 3011,
+                "latency_ms": 202.95560010708869,
+                "result_count": 348
+            },
+            {
+                "start_node": 912,
+                "latency_ms": 531.5179999452084,
+                "result_count": 1686
+            },
+            {
+                "start_node": 826,
+                "latency_ms": 795.4756000544876,
+                "result_count": 2298
+            },
+            {
+                "start_node": 3404,
+                "latency_ms": 802.6759999338537,
+                "result_count": 2175
+            },
+            {
+                "start_node": 864,
+                "latency_ms": 95.67570011131465,
+                "result_count": 0
+            },
+            {
+                "start_node": 3213,
+                "latency_ms": 340.5818999744952,
+                "result_count": 1801
+            },
+            {
+                "start_node": 8083,
+                "latency_ms": 184.91580011323094,
+                "result_count": 0
+            },
+            {
+                "start_node": 3077,
+                "latency_ms": 345.4920998774469,
+                "result_count": 1673
+            },
+            {
+                "start_node": 5576,
+                "latency_ms": 196.14969985559583,
+                "result_count": 987
+            },
+            {
+                "start_node": 2357,
+                "latency_ms": 477.97010000795126,
+                "result_count": 1927
+            },
+            {
+                "start_node": 7661,
+                "latency_ms": 539.1674998681992,
+                "result_count": 1334
+            },
+            {
+                "start_node": 376,
+                "latency_ms": 700.2614000812173,
+                "result_count": 2216
+            },
+            {
+                "start_node": 6843,
+                "latency_ms": 185.99200015887618,
+                "result_count": 570
+            },
+            {
+                "start_node": 4170,
+                "latency_ms": 127.45229993015528,
+                "result_count": 0
+            },
+            {
+                "start_node": 4909,
+                "latency_ms": 214.00549984537065,
+                "result_count": 397
+            },
+            {
+                "start_node": 1111,
+                "latency_ms": 704.7156000044197,
+                "result_count": 2301
+            },
+            {
+                "start_node": 3392,
+                "latency_ms": 810.5314001441002,
+                "result_count": 2138
+            },
+            {
+                "start_node": 706,
+                "latency_ms": 820.8846000488847,
+                "result_count": 2276
+            },
+            {
+                "start_node": 5068,
+                "latency_ms": 740.3015000745654,
+                "result_count": 1859
+            },
+            {
+                "start_node": 2615,
+                "latency_ms": 270.56690002791584,
+                "result_count": 0
+            },
+            {
+                "start_node": 7894,
+                "latency_ms": 245.44449988752604,
+                "result_count": 927
+            },
+            {
+                "start_node": 5816,
+                "latency_ms": 888.6361999902874,
+                "result_count": 2184
+            },
+            {
+                "start_node": 5717,
+                "latency_ms": 448.9354998804629,
+                "result_count": 1496
+            },
+            {
+                "start_node": 8225,
+                "latency_ms": 156.38659987598658,
+                "result_count": 0
+            },
+            {
+                "start_node": 3235,
+                "latency_ms": 205.4045998957008,
+                "result_count": 0
+            },
+            {
+                "start_node": 5320,
+                "latency_ms": 547.7553000673652,
+                "result_count": 1824
+            },
+            {
+                "start_node": 1706,
+                "latency_ms": 494.2334000952542,
+                "result_count": 1427
+            },
+            {
+                "start_node": 6595,
+                "latency_ms": 529.6513000503182,
+                "result_count": 1785
+            },
+            {
+                "start_node": 622,
+                "latency_ms": 169.06800004653633,
+                "result_count": 0
+            },
+            {
+                "start_node": 398,
+                "latency_ms": 448.14460002817214,
+                "result_count": 1727
+            },
+            {
+                "start_node": 6145,
+                "latency_ms": 266.3352000527084,
+                "result_count": 0
+            },
+            {
+                "start_node": 2026,
+                "latency_ms": 225.02510016784072,
+                "result_count": 122
+            },
+            {
+                "start_node": 7277,
+                "latency_ms": 504.12110006436706,
+                "result_count": 1172
+            },
+            {
+                "start_node": 2579,
+                "latency_ms": 191.91460008732975,
+                "result_count": 0
+            },
+            {
+                "start_node": 714,
+                "latency_ms": 285.7437999919057,
+                "result_count": 0
+            },
+            {
+                "start_node": 8157,
+                "latency_ms": 128.48529987968504,
+                "result_count": 68
+            },
+            {
+                "start_node": 2071,
+                "latency_ms": 549.6175000444055,
+                "result_count": 1714
+            },
+            {
+                "start_node": 8277,
+                "latency_ms": 264.46520001627505,
+                "result_count": 0
+            },
+            {
+                "start_node": 902,
+                "latency_ms": 231.81840009056032,
+                "result_count": 625
+            },
+            {
+                "start_node": 3405,
+                "latency_ms": 177.5781000033021,
+                "result_count": 0
+            },
+            {
+                "start_node": 2478,
+                "latency_ms": 554.3289000634104,
+                "result_count": 1524
+            },
+            {
+                "start_node": 4111,
+                "latency_ms": 612.04389994964,
+                "result_count": 1866
+            },
+            {
+                "start_node": 5889,
+                "latency_ms": 102.20009996555746,
+                "result_count": 0
+            },
+            {
+                "start_node": 7941,
+                "latency_ms": 306.61560012958944,
+                "result_count": 701
+            },
+            {
+                "start_node": 3263,
+                "latency_ms": 266.42190013080835,
+                "result_count": 0
+            },
+            {
+                "start_node": 1448,
+                "latency_ms": 621.4368999935687,
+                "result_count": 1676
+            },
+            {
+                "start_node": 3313,
+                "latency_ms": 1143.8488001003861,
+                "result_count": 1956
+            },
+            {
+                "start_node": 3183,
+                "latency_ms": 486.05740000493824,
+                "result_count": 1807
+            },
+            {
+                "start_node": 1861,
+                "latency_ms": 107.2619000915438,
+                "result_count": 0
+            },
+            {
+                "start_node": 6232,
+                "latency_ms": 509.1329999268055,
+                "result_count": 1264
+            },
+            {
+                "start_node": 2380,
+                "latency_ms": 763.9720998704433,
+                "result_count": 1413
+            },
+            {
+                "start_node": 6571,
+                "latency_ms": 177.57060006260872,
+                "result_count": 0
+            },
+            {
+                "start_node": 6391,
+                "latency_ms": 119.96010015718639,
+                "result_count": 0
+            }
+        ]
+    }
+]

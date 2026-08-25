@@ -1,0 +1,23 @@
+{
+    "database": "arangodb",
+    "workload": "mixed",
+    "total_operations": 500,
+    "read_operations": 400,
+    "write_operations": 100,
+    "workers": 5,
+    "run_id": "005083a8-68b6-4876-b104-9993d9a58763",
+    "elapsed_seconds": 4.539368399884552,
+    "throughput_ops_per_sec": 110.14748219437672,
+    "total": {
+        "p50_ms": 44.069900061003864,
+        "p95_ms": 50.51217996515334
+    },
+    "read": {
+        "p50_ms": 43.98675006814301,
+        "p95_ms": 44.766865111887455
+    },
+    "write": {
+        "p50_ms": 47.566200024448335,
+        "p95_ms": 57.83166512846947
+    }
+}
